@@ -1,0 +1,5 @@
+# Copie para .env e ajuste. O .env não vai para o git.
+PORT=8000
+ENV=development
+DATABASE_URL=sqlite+aiosqlite:///data/zhu_forus.db
+CORS_ALLOWED_ORIGINS=*
